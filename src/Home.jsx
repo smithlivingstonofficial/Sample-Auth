@@ -18,7 +18,7 @@ const Home = ({ user }) => {
 
   return (
     <div>
-      <h2>Hi!, {user?.displayName}!</h2>
+      <h2>Hi, Hello, {user?.displayName}!</h2>
       <button onClick={handleSignOut}>Sign Out</button>
     </div>
   );
